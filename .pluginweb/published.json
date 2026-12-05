@@ -5,9 +5,9 @@
     "adbpro": {
       "basePath": "/adbpro/",
       "sourceRepository": "Codetroupe/adbpro",
-      "sourceCommit": "445060926e5904b13a1560b791604a94036cdb9f",
-      "sourceTreeSha256": "473fea42dfe222e0ec617aa9c0f4e6276840371577c3ff69a44750eb97613013",
-      "outputTreeSha256": "2ed91131f86adb6529f000dca5226e3c38127e8d18625a7173f0be432cd11d98"
+      "sourceCommit": "f4379f15ed9b7fbff33d411b10f7504d8181e809",
+      "sourceTreeSha256": "172255380c3b9ca2337508f028cb5668f762e1695c3bbbb83b795c96789080ad",
+      "outputTreeSha256": "da20d28adfd9f5395db6b31b0d1da3685e2de4335f9e6642cdcd1fa1a691c791"
     },
     "googleplayapi": {
       "basePath": "/googleplayapi/",
@@ -19,7 +19,7 @@
     "portal": {
       "basePath": "/",
       "sourceRepository": "Codetroupe/pluginWeb",
-      "sourceCommit": "afdac865696d30cf437380990e8355b7ca9b3783",
+      "sourceCommit": "aae3975ec7b7bedb3b251926d081195161b81f22",
       "sourceTreeSha256": "574cbe1d17d4f69208158a0c3bb85814e69f36c8068f53ab52473cf3b31e1c2f",
       "outputTreeSha256": "7e1c3a08d07053a5cc21115a637ec3d0c0ceaf04b8fc91c731dde4ec3672464b"
     }
